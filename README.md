@@ -1,30 +1,17 @@
-### Lev
+# Lev
 
-Computer Engineering student in Tbilisi, Georgia.
+I’m a computer engineering student interested in reverse engineering and firmware security. I use Python to explore binary formats and study C to understand how programs are represented in memory.
 
-I'm learning how software works close to the hardware: C, memory, what the
-compiler actually turns my code into, and eventually how to take apart real
-firmware. The long-term goal is embedded and firmware security.
+## Selected work
 
-**Right now**
+### [fwtriage](https://github.com/LevXddd/fwtriage) · Python CLI
 
-- Building [fwtriage](https://github.com/LevXddd/fwtriage), a small Python tool for a first look at
-  binary and firmware files (file type, SHA-256, strings, entropy). It's also my CS50P final project.
-- Working through *Modern C* by Jens Gustedt in [c-playground](https://github.com/LevXddd/c-playground)
-- Starting on crackmes and picoCTF, notes go to [writeups](https://github.com/LevXddd/writeups)
+What can you learn about a binary without running it? My CS50P final project scans for file signatures, extracts printable text and measures byte entropy. The [sample walkthrough](https://github.com/LevXddd/fwtriage#try-the-included-sample) shows how to locate a second signature inside an ELF file and interpret the result.
 
-The full plan is in [roadmap](https://github.com/LevXddd/roadmap). I tick things off as I actually finish them.
+### [Spinwright](https://github.com/LevXddd/spinwright) · Design in progress
 
-**Tools I use day to day**
+A university project about testing simulated outcomes against a probability model. The design separates two questions. Do the observed frequencies fit the model? Can a reported outcome be checked against an earlier commitment?
 
-C · C++ · Python · Linux (CachyOS) · Git · GDB · Make
+## Coursework
 
-**Earlier stuff**
-
-I started with C++ in [Endurance](https://github.com/LevXddd/Endurance), and I also built
-a small Python pipeline that makes short C++ tutorial videos ([shorts](https://github.com/LevXddd/shorts)).
-
----
-
-I'm still early in all of this, so the repos show the process, not a finished portfolio.
-If you're into reverse engineering or embedded stuff too, feel free to reach out.
+[Selected CS50P exercises](https://github.com/LevXddd/cs50p) cover input validation, regular expressions and time conversion. The repository includes tests for boundary cases.

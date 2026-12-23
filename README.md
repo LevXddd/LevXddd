@@ -1,6 +1,6 @@
 # Lev
 
-I’m a computer engineering student interested in reverse engineering and firmware security. I use Python to explore binary formats and study C to understand how programs are represented in memory.
+I’m a computer engineering student from Georgia interested in reverse engineering and firmware security. I use Python to explore binary formats and study C to understand how programs are represented in memory.
 
 ## Selected work
 

@@ -12,6 +12,10 @@ What can you learn about a binary without running it? My CS50P final project sca
 
 A university project about testing simulated outcomes against a probability model. The design separates two questions. Do the observed frequencies fit the model? Can a reported outcome be checked against an earlier commitment?
 
-## Coursework
+## Open Source Contributions
 
-[Selected CS50P exercises](https://github.com/LevXddd/cs50p) cover input validation, regular expressions and time conversion. The repository includes tests for boundary cases.
+- [agentic_security](https://github.com/msoedov/agentic_security/pull/720) — Fixed how the CLI handles `--spec` without a value.
+- [ci-burst](https://github.com/mikomiel/ci-burst/pull/412) — Added support for `--until` timestamps ending in `Z` on Python 3.10.
+- [humanize](https://github.com/python-humanize/humanize/pull/588) — Added Georgian localization (`ka_GE`).
+- [django-treebeard](https://github.com/django-treebeard/django-treebeard/pull/443) — Translated all 15 interface messages into Georgian.
+- [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats/pull/977) — Translated the streak card into Georgian.

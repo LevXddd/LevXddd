@@ -8,7 +8,7 @@ I’m a computer engineering student from Georgia interested in reverse engineer
 
 What can you learn about a binary without running it? My CS50P final project scans for file signatures, extracts printable text and measures byte entropy. The [sample walkthrough](https://github.com/LevXddd/fwtriage#try-the-included-sample) shows how to locate a second signature inside an ELF file and interpret the result.
 
-### [Spinwright](https://github.com/LevXddd/spinwright) · Design in progress
+### [Spinwright](https://github.com/LevXddd/spinwright) · C/Python implementation
 
 A university project about testing simulated outcomes against a probability model. The design separates two questions. Do the observed frequencies fit the model? Can a reported outcome be checked against an earlier commitment?
 
